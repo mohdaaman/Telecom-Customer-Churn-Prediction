@@ -165,7 +165,7 @@ Random Forest achieved the highest overall accuracy, while Naive Bayes performed
 
 ## Author
 
-**[Your Name]**
+**Mohd Aaman**
 
 Master of Computer Applications (MCA)
 
